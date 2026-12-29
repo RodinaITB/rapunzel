@@ -513,7 +513,12 @@
             14
             15</div>
           <textarea id="javaCode" spellcheck="false" wrap="off" aria-label="Java code editor" oninput="updateLines()"
-            onscroll="syncLines()">package com.abccollege.trackme;
+            onscroll="syncLines()">
+            
+            
+implementation("com.google.android.gms:play-services-code-scanner:16.1.0")
+            
+package com.abccollege.trackme;
 
 import android.content.ContentValues;
 import android.content.Context;
